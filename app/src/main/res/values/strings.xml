@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Help Me Application</string>
+    <string name="supabaseUrl"></string>
+    <string name="supabaseKey">sb_publishable_vI21jHbJdZr8eGuMWLR7lg_aoN98dRj</string>
+</resources>
+
